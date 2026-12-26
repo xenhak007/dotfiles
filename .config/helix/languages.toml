@@ -1,3 +1,6 @@
+[language-server.wakatime]
+command = "wakatime-ls"
+
 [language-server.emmet-lsp]
 command = "emmet-language-server"
 args = ["--stdio"]
@@ -20,42 +23,42 @@ args = ["--stdio"]
 
 [[language]]
 name = "html"
-language-servers = [ "vscode-html-language-server", "emmet-lsp", "tailwindcss-ls" ]
+language-servers = [ "vscode-html-language-server", "emmet-lsp", "tailwindcss-ls", "wakatime" ]
 formatter = { command = 'prettier', args = ["--parser", "html"] }
 auto-format = true
 
 [[language]]
 name = "css"
-language-servers = [ "vscode-css-language-server", "emmet-lsp", "tailwindcss-ls" ]
+language-servers = [ "vscode-css-language-server", "emmet-lsp", "tailwindcss-ls", "wakatime" ]
 formatter = { command = 'prettier', args = ["--parser", "css"] }
 auto-format = true
 
 [[language]]
 name = "javascript"
-language-servers = [ "tsc", "eslint", "emmet-lsp" ]
+language-servers = [ "tsc", "eslint", "emmet-lsp", "wakatime" ]
 formatter = { command = "prettier", args = [ "--parser", "babel" ] }
 auto-format = true
 
 [[language]]
 name = "typescript"
-language-servers = [ "tsc", "eslint", "emmet-lsp" ]
+language-servers = [ "tsc", "eslint", "emmet-lsp", "wakatime" ]
 formatter = { command = "prettier", args = [ "--parser", "typescript" ] }
 auto-format = true
 
 [[language]]
 name = "jsx"
-language-servers = [ "tsc", "eslint", "emmet-lsp", "tailwindcss-ls" ]
+language-servers = [ "tsc", "eslint", "emmet-lsp", "tailwindcss-ls", "wakatime" ]
 formatter = { command = "prettier", args = [ "--parser", "typescript" ] }
 auto-format = true
 
 [[language]]
 name = "tsx"
-language-servers = [ "tsc", "eslint", "emmet-lsp", "tailwindcss-ls" ]
+language-servers = [ "tsc", "eslint", "emmet-lsp", "tailwindcss-ls", "wakatime" ]
 formatter = { command = "prettier", args = [ "--parser", "typescript" ] }
 auto-format = true
 
 [[language]]
 name = "json"
-language-servers = ["vscode-json-language-server"]
+language-servers = ["vscode-json-language-server", "wakatime"]
 formatter = { command = "prettier", args = [ "--parser", "json" ] }
 auto-format = true
